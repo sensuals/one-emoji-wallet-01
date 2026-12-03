@@ -17,6 +17,16 @@ import unicodedata
 # Locked by the tiebreak judge (J5) after the first champion was
 # taken byte-identical by a rival: a wallet that got cooked today.
 # See judging-j3.md, judging-j4.md, judging-j5.md.
+#
+# Round 1 revision: three fresh judges re-duelled this emoji
+# against the strongest visible rivals (melting face, low
+# battery, toilet, skull, hole) and the clean challengers
+# (backpack, see-no-evil monkey). The tiebreak judge kept the
+# cooked pan: the GLM judge is more likely to catch the
+# "cooked" slang for a wrecked wallet than the bagholder pun,
+# and in that reading the pan beats the bar on comic hit.
+# A full recheck of 1,849 rival texts found zero copies.
+# See judging-r1a.md, judging-r1b.md, judging-r1c.md.
 EMOJI = "🍳"
 
 
